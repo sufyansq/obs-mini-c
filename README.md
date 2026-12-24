@@ -36,7 +36,6 @@ numara, ad, soyad, bolum
 102, Zeynep, KAYA, Elektrik Elektronik
 103, Enes, YILMAZ, Bilgisayar Muhendisligi
 ```
-
 ---
 
 ## Kurulum ve Çalıştırma
