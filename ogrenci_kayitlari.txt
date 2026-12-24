@@ -1,0 +1,5 @@
+105, Aslihan, KILIC, Yazilim Muhendisligi
+101, Sufian, ALQATAWNA, Yazilim Muhendisligi
+103, Enes, YILMAZ, Bilgisayar Muhendisligi
+102, Zeynep, KAYA, Elektrik Elektronik
+104, Mehmet, DEMIR, Yazilim Muhendisligi
